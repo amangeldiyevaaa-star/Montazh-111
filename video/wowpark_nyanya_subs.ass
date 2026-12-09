@@ -1,0 +1,144 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter Black,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,330,1
+Style: Logo,Inter Black,150,&H0000E5FF,&H00FFFFFF,&H003D1FFF,&H80000000,0,0,0,0,100,100,2,0,1,12,8,5,0,0,0,1
+Style: Small,Inter Black,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,8,0,1,5,3,5,0,0,0,1
+Style: Badge,Inter Black,40,&H003D1FFF,&H00FFFFFF,&H00FFFFFF,&H80000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: BadgeT,Inter Black,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: Sticker,Inter Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: CTA,Inter Black,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: CTA2,Inter Black,84,&H0000E5FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:02.60,Logo,,0,0,0,,{\an5\pos(540,330)\fscx0\fscy0\t(0,250,\fscx125\fscy125)\t(250,400,\fscx100\fscy100)\t(2300,2600,\alpha&HFF&)}WOW PARK
+Dialogue: 5,0:00:00.15,0:00:02.60,Small,,0,0,0,,{\an5\pos(540,470)\alpha&HFF&\t(200,500,\alpha&H00&)\t(2300,2600,\alpha&HFF&)}ОЙЫН ПАРКІ
+Dialogue: 4,0:00:02.60,0:00:27.40,Badge,,0,0,0,,{\an7\pos(40,60)\p1\1c&H3D1FFF&\3c&HFFFFFF&\bord5\shad0\fad(300,200)}m 50 0 l 280 0 b 330 0 330 0 330 50 l 330 50 b 330 100 330 100 280 100 l 50 100 b 0 100 0 100 0 50 l 0 50 b 0 0 0 0 50 0
+Dialogue: 5,0:00:02.60,0:00:27.40,BadgeT,,0,0,0,,{\an5\pos(205,111)\fad(300,200)}WOW PARK
+Dialogue: 6,0:00:01.90,0:00:04.70,Badge,,0,0,0,,{\an5\pos(540,620)\frz-4\p1\1c&H3D1FFF&\3c&HFFFFFF&\bord7\shad6\4a&H80&\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)\org(540,620)}m 60 0 l 480 0 b 540 0 540 0 540 60 l 540 70 b 540 130 540 130 480 130 l 60 130 b 0 130 0 130 0 70 l 0 60 b 0 0 0 0 60 0
+Dialogue: 7,0:00:01.90,0:00:04.70,Sticker,,0,0,0,,{\an5\pos(540,620)\frz-4\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)}НЯНЯ ҚЫЗМЕТІ
+Dialogue: 6,0:00:09.60,0:00:11.80,Badge,,0,0,0,,{\an5\pos(540,620)\frz3\p1\1c&HE0A000&\3c&HFFFFFF&\bord7\shad6\4a&H80&\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)\org(540,620)}m 60 0 l 440 0 b 500 0 500 0 500 60 l 500 70 b 500 130 500 130 440 130 l 60 130 b 0 130 0 130 0 70 l 0 60 b 0 0 0 0 60 0
+Dialogue: 7,0:00:09.60,0:00:11.80,Sticker,,0,0,0,,{\an5\pos(540,620)\frz3\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)}БАЛА КҮТУШІ
+Dialogue: 6,0:00:12.90,0:00:15.50,Badge,,0,0,0,,{\an5\pos(540,560)\frz-3\p1\1c&H9B3D8E&\3c&HFFFFFF&\bord7\shad6\4a&H80&\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)\org(540,560)}m 60 0 l 600 0 b 660 0 660 0 660 60 l 660 70 b 660 130 660 130 600 130 l 60 130 b 0 130 0 130 0 70 l 0 60 b 0 0 0 0 60 0
+Dialogue: 7,0:00:12.90,0:00:15.50,Sticker,,0,0,0,,{\an5\pos(540,560)\frz-3\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)}СІЗ — ДЕМАЛАСЫЗ
+Dialogue: 6,0:00:16.00,0:00:21.10,Badge,,0,0,0,,{\an5\pos(540,560)\frz3\p1\1c&H00A5FF&\3c&HFFFFFF&\bord7\shad6\4a&H80&\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)\org(540,560)}m 60 0 l 680 0 b 740 0 740 0 740 60 l 740 70 b 740 130 740 130 680 130 l 60 130 b 0 130 0 130 0 70 l 0 60 b 0 0 0 0 60 0
+Dialogue: 7,0:00:16.00,0:00:21.10,Sticker,,0,0,0,,{\an5\pos(540,560)\frz3\fscx0\fscy0\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)\fad(0,250)}БАЛАҢЫЗ — ОЙНАЙДЫ
+Dialogue: 6,0:00:21.60,0:00:28.70,Badge,,0,0,0,,{\an5\pos(540,520)\p1\1c&H3D1FFF&\3c&HFFFFFF&\bord8\shad8\4a&H70&\fscx0\fscy0\t(0,200,\fscx110\fscy110)\t(200,320,\fscx100\fscy100)\t(1500,1900,\fscx106\fscy106)\t(1900,2300,\fscx100\fscy100)\t(2300,2700,\fscx106\fscy106)\t(2700,3100,\fscx100\fscy100)}m 70 0 l 830 0 b 900 0 900 0 900 70 l 900 180 b 900 250 900 250 830 250 l 70 250 b 0 250 0 250 0 180 l 0 70 b 0 0 0 0 70 0
+Dialogue: 7,0:00:21.60,0:00:28.70,CTA,,0,0,0,,{\an5\pos(540,490)\fscx0\fscy0\t(0,200,\fscx110\fscy110)\t(200,320,\fscx100\fscy100)}WOW PARK-ҚА
+Dialogue: 7,0:00:21.75,0:00:28.70,CTA2,,0,0,0,,{\an5\pos(540,575)\alpha&HFF&\t(150,350,\alpha&H00&)}КЕЛІҢІЗ!
+Dialogue: 3,0:00:22.05,0:00:25.34,Badge,,0,0,0,,{\an5\move(483,-40,412,1960)\p1\bord0\shad0\1c&H00E5FF&\frz8\t(\frz210)}m 0 0 l 21 0 l 21 13 l 0 13
+Dialogue: 3,0:00:22.42,0:00:25.06,Badge,,0,0,0,,{\an5\move(822,-40,702,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz66\t(\frz474)}m 0 0 l 26 0 l 26 16 l 0 16
+Dialogue: 3,0:00:22.02,0:00:24.47,Badge,,0,0,0,,{\an5\move(737,-40,721,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz3\t(\frz624)}m 0 0 l 15 0 l 15 9 l 0 9
+Dialogue: 3,0:00:22.80,0:00:25.29,Badge,,0,0,0,,{\an5\move(533,-40,531,1960)\p1\bord0\shad0\1c&HE0A000&\frz11\t(\frz632)}m 0 0 l 18 0 l 18 11 l 0 11
+Dialogue: 3,0:00:22.61,0:00:25.57,Badge,,0,0,0,,{\an5\move(691,-40,667,1960)\p1\bord0\shad0\1c&H59D35E&\frz35\t(\frz245)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:21.61,0:00:24.25,Badge,,0,0,0,,{\an5\move(614,-40,623,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz24\t(\frz411)}m 0 0 l 25 0 l 25 15 l 0 15
+Dialogue: 3,0:00:22.50,0:00:25.34,Badge,,0,0,0,,{\an5\move(867,-40,836,1960)\p1\bord0\shad0\1c&HE0A000&\frz33\t(\frz616)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:21.72,0:00:24.62,Badge,,0,0,0,,{\an5\move(88,-40,203,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz82\t(\frz441)}m 0 0 l 18 0 l 18 11 l 0 11
+Dialogue: 3,0:00:21.82,0:00:25.03,Badge,,0,0,0,,{\an5\move(702,-40,763,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz81\t(\frz523)}m 0 0 l 15 0 l 15 9 l 0 9
+Dialogue: 3,0:00:22.01,0:00:24.75,Badge,,0,0,0,,{\an5\move(903,-40,917,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz25\t(\frz663)}m 0 0 l 25 0 l 25 15 l 0 15
+Dialogue: 3,0:00:21.75,0:00:24.04,Badge,,0,0,0,,{\an5\move(662,-40,654,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz78\t(\frz641)}m 0 0 l 17 0 l 17 10 l 0 10
+Dialogue: 3,0:00:21.78,0:00:25.39,Badge,,0,0,0,,{\an5\move(486,-40,571,1960)\p1\bord0\shad0\1c&H00E5FF&\frz5\t(\frz382)}m 0 0 l 18 0 l 18 11 l 0 11
+Dialogue: 3,0:00:22.94,0:00:26.58,Badge,,0,0,0,,{\an5\move(169,-40,186,1960)\p1\bord0\shad0\1c&H00E5FF&\frz41\t(\frz347)}m 0 0 l 25 0 l 25 15 l 0 15
+Dialogue: 3,0:00:23.05,0:00:26.41,Badge,,0,0,0,,{\an5\move(658,-40,547,1960)\p1\bord0\shad0\1c&HE0A000&\frz79\t(\frz298)}m 0 0 l 20 0 l 20 12 l 0 12
+Dialogue: 3,0:00:22.04,0:00:24.61,Badge,,0,0,0,,{\an5\move(909,-40,840,1960)\p1\bord0\shad0\1c&HE0A000&\frz73\t(\frz204)}m 0 0 l 23 0 l 23 14 l 0 14
+Dialogue: 3,0:00:21.67,0:00:24.12,Badge,,0,0,0,,{\an5\move(744,-40,779,1960)\p1\bord0\shad0\1c&HE0A000&\frz73\t(\frz249)}m 0 0 l 26 0 l 26 16 l 0 16
+Dialogue: 3,0:00:23.07,0:00:25.91,Badge,,0,0,0,,{\an5\move(899,-40,807,1960)\p1\bord0\shad0\1c&H00E5FF&\frz7\t(\frz228)}m 0 0 l 17 0 l 17 10 l 0 10
+Dialogue: 3,0:00:22.49,0:00:26.15,Badge,,0,0,0,,{\an5\move(345,-40,215,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz62\t(\frz498)}m 0 0 l 23 0 l 23 14 l 0 14
+Dialogue: 3,0:00:22.08,0:00:24.34,Badge,,0,0,0,,{\an5\move(510,-40,630,1960)\p1\bord0\shad0\1c&HE0A000&\frz52\t(\frz533)}m 0 0 l 27 0 l 27 16 l 0 16
+Dialogue: 3,0:00:22.32,0:00:24.88,Badge,,0,0,0,,{\an5\move(410,-40,511,1960)\p1\bord0\shad0\1c&H00E5FF&\frz28\t(\frz415)}m 0 0 l 20 0 l 20 12 l 0 12
+Dialogue: 3,0:00:21.97,0:00:25.51,Badge,,0,0,0,,{\an5\move(908,-40,868,1960)\p1\bord0\shad0\1c&H59D35E&\frz24\t(\frz216)}m 0 0 l 27 0 l 27 16 l 0 16
+Dialogue: 3,0:00:21.98,0:00:24.55,Badge,,0,0,0,,{\an5\move(75,-40,43,1960)\p1\bord0\shad0\1c&H59D35E&\frz33\t(\frz272)}m 0 0 l 17 0 l 17 10 l 0 10
+Dialogue: 3,0:00:21.68,0:00:25.27,Badge,,0,0,0,,{\an5\move(665,-40,574,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz51\t(\frz692)}m 0 0 l 23 0 l 23 14 l 0 14
+Dialogue: 3,0:00:22.34,0:00:24.68,Badge,,0,0,0,,{\an5\move(82,-40,225,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz43\t(\frz351)}m 0 0 l 17 0 l 17 10 l 0 10
+Dialogue: 3,0:00:22.80,0:00:25.96,Badge,,0,0,0,,{\an5\move(965,-40,1030,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz27\t(\frz535)}m 0 0 l 27 0 l 27 16 l 0 16
+Dialogue: 3,0:00:22.11,0:00:24.90,Badge,,0,0,0,,{\an5\move(549,-40,437,1960)\p1\bord0\shad0\1c&HE0A000&\frz80\t(\frz542)}m 0 0 l 21 0 l 21 13 l 0 13
+Dialogue: 3,0:00:21.67,0:00:25.22,Badge,,0,0,0,,{\an5\move(391,-40,378,1960)\p1\bord0\shad0\1c&H00E5FF&\frz21\t(\frz552)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:22.45,0:00:25.77,Badge,,0,0,0,,{\an5\move(951,-40,1000,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz0\t(\frz308)}m 0 0 l 28 0 l 28 17 l 0 17
+Dialogue: 3,0:00:21.62,0:00:25.13,Badge,,0,0,0,,{\an5\move(321,-40,373,1960)\p1\bord0\shad0\1c&H59D35E&\frz28\t(\frz481)}m 0 0 l 15 0 l 15 9 l 0 9
+Dialogue: 3,0:00:22.92,0:00:25.42,Badge,,0,0,0,,{\an5\move(109,-40,128,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz60\t(\frz668)}m 0 0 l 24 0 l 24 14 l 0 14
+Dialogue: 3,0:00:22.26,0:00:24.58,Badge,,0,0,0,,{\an5\move(1078,-40,985,1960)\p1\bord0\shad0\1c&H59D35E&\frz71\t(\frz642)}m 0 0 l 25 0 l 25 15 l 0 15
+Dialogue: 3,0:00:22.51,0:00:24.92,Badge,,0,0,0,,{\an5\move(526,-40,416,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz1\t(\frz352)}m 0 0 l 19 0 l 19 11 l 0 11
+Dialogue: 3,0:00:22.84,0:00:25.17,Badge,,0,0,0,,{\an5\move(710,-40,792,1960)\p1\bord0\shad0\1c&H59D35E&\frz26\t(\frz603)}m 0 0 l 22 0 l 22 13 l 0 13
+Dialogue: 3,0:00:22.18,0:00:25.52,Badge,,0,0,0,,{\an5\move(637,-40,691,1960)\p1\bord0\shad0\1c&H00E5FF&\frz9\t(\frz258)}m 0 0 l 27 0 l 27 16 l 0 16
+Dialogue: 3,0:00:22.37,0:00:25.22,Badge,,0,0,0,,{\an5\move(749,-40,826,1960)\p1\bord0\shad0\1c&H00E5FF&\frz80\t(\frz651)}m 0 0 l 27 0 l 27 16 l 0 16
+Dialogue: 3,0:00:22.56,0:00:26.15,Badge,,0,0,0,,{\an5\move(401,-40,467,1960)\p1\bord0\shad0\1c&H00E5FF&\frz71\t(\frz285)}m 0 0 l 21 0 l 21 13 l 0 13
+Dialogue: 3,0:00:22.91,0:00:25.38,Badge,,0,0,0,,{\an5\move(761,-40,778,1960)\p1\bord0\shad0\1c&H59D35E&\frz43\t(\frz332)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:22.67,0:00:24.87,Badge,,0,0,0,,{\an5\move(9,-40,-80,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz14\t(\frz449)}m 0 0 l 18 0 l 18 11 l 0 11
+Dialogue: 3,0:00:22.39,0:00:25.37,Badge,,0,0,0,,{\an5\move(991,-40,991,1960)\p1\bord0\shad0\1c&HE0A000&\frz29\t(\frz592)}m 0 0 l 20 0 l 20 12 l 0 12
+Dialogue: 3,0:00:23.08,0:00:26.22,Badge,,0,0,0,,{\an5\move(369,-40,246,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz40\t(\frz478)}m 0 0 l 24 0 l 24 14 l 0 14
+Dialogue: 3,0:00:22.77,0:00:25.83,Badge,,0,0,0,,{\an5\move(956,-40,1065,1960)\p1\bord0\shad0\1c&H59D35E&\frz78\t(\frz516)}m 0 0 l 28 0 l 28 17 l 0 17
+Dialogue: 3,0:00:22.19,0:00:24.77,Badge,,0,0,0,,{\an5\move(905,-40,940,1960)\p1\bord0\shad0\1c&HE0A000&\frz17\t(\frz421)}m 0 0 l 23 0 l 23 14 l 0 14
+Dialogue: 3,0:00:22.51,0:00:25.72,Badge,,0,0,0,,{\an5\move(169,-40,109,1960)\p1\bord0\shad0\1c&HE0A000&\frz47\t(\frz301)}m 0 0 l 23 0 l 23 14 l 0 14
+Dialogue: 3,0:00:22.61,0:00:26.14,Badge,,0,0,0,,{\an5\move(717,-40,773,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz42\t(\frz534)}m 0 0 l 15 0 l 15 9 l 0 9
+Dialogue: 3,0:00:22.09,0:00:24.74,Badge,,0,0,0,,{\an5\move(761,-40,621,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz11\t(\frz610)}m 0 0 l 14 0 l 14 8 l 0 8
+Dialogue: 3,0:00:22.81,0:00:26.44,Badge,,0,0,0,,{\an5\move(735,-40,678,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz63\t(\frz538)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:22.74,0:00:26.39,Badge,,0,0,0,,{\an5\move(157,-40,95,1960)\p1\bord0\shad0\1c&H59D35E&\frz86\t(\frz653)}m 0 0 l 15 0 l 15 9 l 0 9
+Dialogue: 3,0:00:22.53,0:00:25.97,Badge,,0,0,0,,{\an5\move(455,-40,512,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz30\t(\frz659)}m 0 0 l 18 0 l 18 11 l 0 11
+Dialogue: 3,0:00:22.66,0:00:25.32,Badge,,0,0,0,,{\an5\move(1003,-40,1020,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz80\t(\frz471)}m 0 0 l 17 0 l 17 10 l 0 10
+Dialogue: 3,0:00:22.95,0:00:25.75,Badge,,0,0,0,,{\an5\move(925,-40,935,1960)\p1\bord0\shad0\1c&HE0A000&\frz56\t(\frz410)}m 0 0 l 20 0 l 20 12 l 0 12
+Dialogue: 3,0:00:21.98,0:00:25.52,Badge,,0,0,0,,{\an5\move(26,-40,163,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz46\t(\frz406)}m 0 0 l 21 0 l 21 13 l 0 13
+Dialogue: 3,0:00:22.53,0:00:24.97,Badge,,0,0,0,,{\an5\move(795,-40,879,1960)\p1\bord0\shad0\1c&HE0A000&\frz77\t(\frz607)}m 0 0 l 15 0 l 15 9 l 0 9
+Dialogue: 3,0:00:22.97,0:00:26.30,Badge,,0,0,0,,{\an5\move(639,-40,602,1960)\p1\bord0\shad0\1c&H59D35E&\frz77\t(\frz598)}m 0 0 l 21 0 l 21 13 l 0 13
+Dialogue: 3,0:00:21.82,0:00:24.38,Badge,,0,0,0,,{\an5\move(135,-40,52,1960)\p1\bord0\shad0\1c&H00E5FF&\frz20\t(\frz403)}m 0 0 l 18 0 l 18 11 l 0 11
+Dialogue: 3,0:00:21.63,0:00:24.20,Badge,,0,0,0,,{\an5\move(537,-40,436,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz4\t(\frz686)}m 0 0 l 26 0 l 26 16 l 0 16
+Dialogue: 3,0:00:21.72,0:00:24.33,Badge,,0,0,0,,{\an5\move(648,-40,645,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz80\t(\frz559)}m 0 0 l 28 0 l 28 17 l 0 17
+Dialogue: 3,0:00:22.70,0:00:25.88,Badge,,0,0,0,,{\an5\move(352,-40,243,1960)\p1\bord0\shad0\1c&HFF7AB0&\frz46\t(\frz555)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:22.69,0:00:25.71,Badge,,0,0,0,,{\an5\move(5,-40,65,1960)\p1\bord0\shad0\1c&H3D1FFF&\frz27\t(\frz632)}m 0 0 l 22 0 l 22 13 l 0 13
+Dialogue: 3,0:00:22.33,0:00:24.63,Badge,,0,0,0,,{\an5\move(610,-40,543,1960)\p1\bord0\shad0\1c&HE0A000&\frz65\t(\frz400)}m 0 0 l 16 0 l 16 10 l 0 10
+Dialogue: 3,0:00:22.89,0:00:25.59,Badge,,0,0,0,,{\an5\move(620,-40,501,1960)\p1\bord0\shad0\1c&H59D35E&\frz3\t(\frz342)}m 0 0 l 20 0 l 20 12 l 0 12
+Dialogue: 2,0:00:00.00,0:00:28.63,Badge,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H00E5FF&\clip(0,0,0,14)\t(0,28630,\clip(0,0,1080,14))}m 0 0 l 1080 0 l 1080 14 l 0 14
+Dialogue: 1,0:00:00.75,0:00:01.10,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}СІЗДЕР{\c&HFFFFFF&\fscx100\fscy100} WOW PARK-ТА
+Dialogue: 1,0:00:01.10,0:00:01.30,Sub,,0,0,0,,СІЗДЕР {\c&H00E5FF&\fscx112\fscy112}WOW{\c&HFFFFFF&\fscx100\fscy100} PARK-ТА
+Dialogue: 1,0:00:01.30,0:00:01.85,Sub,,0,0,0,,СІЗДЕР WOW {\c&H00E5FF&\fscx112\fscy112}PARK-ТА{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:01.85,0:00:02.20,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}НЯНЯ{\c&HFFFFFF&\fscx100\fscy100} ҚЫЗМЕТІ ДЕ
+Dialogue: 1,0:00:02.20,0:00:02.70,Sub,,0,0,0,,НЯНЯ {\c&H00E5FF&\fscx112\fscy112}ҚЫЗМЕТІ{\c&HFFFFFF&\fscx100\fscy100} ДЕ
+Dialogue: 1,0:00:02.70,0:00:02.85,Sub,,0,0,0,,НЯНЯ ҚЫЗМЕТІ {\c&H00E5FF&\fscx112\fscy112}ДЕ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:02.85,0:00:03.00,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}БАР{\c&HFFFFFF&\fscx100\fscy100} ЕКЕНІН БІЛЕСІЗДЕР МЕ?
+Dialogue: 1,0:00:03.00,0:00:03.60,Sub,,0,0,0,,БАР {\c&H00E5FF&\fscx112\fscy112}ЕКЕНІН{\c&HFFFFFF&\fscx100\fscy100} БІЛЕСІЗДЕР МЕ?
+Dialogue: 1,0:00:03.60,0:00:04.40,Sub,,0,0,0,,БАР ЕКЕНІН {\c&H00E5FF&\fscx112\fscy112}БІЛЕСІЗДЕР{\c&HFFFFFF&\fscx100\fscy100} МЕ?
+Dialogue: 1,0:00:04.40,0:00:04.90,Sub,,0,0,0,,БАР ЕКЕНІН БІЛЕСІЗДЕР {\c&H00E5FF&\fscx112\fscy112}МЕ?{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:05.25,0:00:05.50,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}ИӘ,{\c&HFFFFFF&\fscx100\fscy100} БІЗДЕ
+Dialogue: 1,0:00:05.50,0:00:06.25,Sub,,0,0,0,,ИӘ, {\c&H00E5FF&\fscx112\fscy112}БІЗДЕ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:06.25,0:00:06.80,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}БАЛАҢЫЗҒА{\c&HFFFFFF&\fscx100\fscy100} ҚАРАЙТЫН,
+Dialogue: 1,0:00:06.80,0:00:07.25,Sub,,0,0,0,,БАЛАҢЫЗҒА {\c&H00E5FF&\fscx112\fscy112}ҚАРАЙТЫН,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:07.25,0:00:08.10,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}ОНЫМЕН{\c&HFFFFFF&\fscx100\fscy100} БІРГЕ
+Dialogue: 1,0:00:08.10,0:00:08.35,Sub,,0,0,0,,ОНЫМЕН {\c&H00E5FF&\fscx112\fscy112}БІРГЕ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:08.35,0:00:08.70,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}УАҚЫТ{\c&HFFFFFF&\fscx100\fscy100} ӨТКІЗЕТІН
+Dialogue: 1,0:00:08.70,0:00:09.45,Sub,,0,0,0,,УАҚЫТ {\c&H00E5FF&\fscx112\fscy112}ӨТКІЗЕТІН{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:09.45,0:00:10.10,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}БАЛА{\c&HFFFFFF&\fscx100\fscy100} КҮТУШІ
+Dialogue: 1,0:00:10.10,0:00:10.75,Sub,,0,0,0,,БАЛА {\c&H00E5FF&\fscx112\fscy112}КҮТУШІ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:10.75,0:00:11.50,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}ҚЫЗМЕТІ{\c&HFFFFFF&\fscx100\fscy100} БАР
+Dialogue: 1,0:00:11.50,0:00:12.00,Sub,,0,0,0,,ҚЫЗМЕТІ {\c&H00E5FF&\fscx112\fscy112}БАР{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:12.55,0:00:12.70,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}СІЗ{\c&HFFFFFF&\fscx100\fscy100} ӨЗІҢІЗ ДЕМАЛЫП,
+Dialogue: 1,0:00:12.70,0:00:13.10,Sub,,0,0,0,,СІЗ {\c&H00E5FF&\fscx112\fscy112}ӨЗІҢІЗ{\c&HFFFFFF&\fscx100\fscy100} ДЕМАЛЫП,
+Dialogue: 1,0:00:13.10,0:00:13.55,Sub,,0,0,0,,СІЗ ӨЗІҢІЗ {\c&H00E5FF&\fscx112\fscy112}ДЕМАЛЫП,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:13.55,0:00:14.40,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}ДӘМДІ{\c&HFFFFFF&\fscx100\fscy100} ТАҒАМДАРЫҢЫЗДАН
+Dialogue: 1,0:00:14.40,0:00:15.25,Sub,,0,0,0,,ДӘМДІ {\c&H00E5FF&\fscx112\fscy112}ТАҒАМДАРЫҢЫЗДАН{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:15.25,0:00:15.70,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}ЛӘЗЗАТ{\c&HFFFFFF&\fscx100\fscy100} АЛЫП ОТЫРҒАН КЕЗДЕ,
+Dialogue: 1,0:00:15.70,0:00:15.90,Sub,,0,0,0,,ЛӘЗЗАТ {\c&H00E5FF&\fscx112\fscy112}АЛЫП{\c&HFFFFFF&\fscx100\fscy100} ОТЫРҒАН КЕЗДЕ,
+Dialogue: 1,0:00:15.90,0:00:16.40,Sub,,0,0,0,,ЛӘЗЗАТ АЛЫП {\c&H00E5FF&\fscx112\fscy112}ОТЫРҒАН{\c&HFFFFFF&\fscx100\fscy100} КЕЗДЕ,
+Dialogue: 1,0:00:16.40,0:00:16.75,Sub,,0,0,0,,ЛӘЗЗАТ АЛЫП ОТЫРҒАН {\c&H00E5FF&\fscx112\fscy112}КЕЗДЕ,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:16.75,0:00:17.60,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}БАЛАҢЫЗ{\c&HFFFFFF&\fscx100\fscy100} ДА
+Dialogue: 1,0:00:17.60,0:00:17.65,Sub,,0,0,0,,БАЛАҢЫЗ {\c&H00E5FF&\fscx112\fscy112}ДА{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:17.65,0:00:18.10,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}БІЗДІҢ{\c&HFFFFFF&\fscx100\fscy100} ОЙЫН АЛАҢЫНДА
+Dialogue: 1,0:00:18.10,0:00:18.40,Sub,,0,0,0,,БІЗДІҢ {\c&H00E5FF&\fscx112\fscy112}ОЙЫН{\c&HFFFFFF&\fscx100\fscy100} АЛАҢЫНДА
+Dialogue: 1,0:00:18.40,0:00:18.85,Sub,,0,0,0,,БІЗДІҢ ОЙЫН {\c&H00E5FF&\fscx112\fscy112}АЛАҢЫНДА{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:18.85,0:00:19.70,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}КӨҢІЛДІ{\c&HFFFFFF&\fscx100\fscy100} УАҚЫТ ӨТКІЗЕ АЛАДЫ
+Dialogue: 1,0:00:19.70,0:00:20.10,Sub,,0,0,0,,КӨҢІЛДІ {\c&H00E5FF&\fscx112\fscy112}УАҚЫТ{\c&HFFFFFF&\fscx100\fscy100} ӨТКІЗЕ АЛАДЫ
+Dialogue: 1,0:00:20.10,0:00:20.70,Sub,,0,0,0,,КӨҢІЛДІ УАҚЫТ {\c&H00E5FF&\fscx112\fscy112}ӨТКІЗЕ{\c&HFFFFFF&\fscx100\fscy100} АЛАДЫ
+Dialogue: 1,0:00:20.70,0:00:21.45,Sub,,0,0,0,,КӨҢІЛДІ УАҚЫТ ӨТКІЗЕ {\c&H00E5FF&\fscx112\fscy112}АЛАДЫ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:21.65,0:00:22.40,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}СОНДЫҚТАН{\c&HFFFFFF&\fscx100\fscy100} WOW PARK-ҚА КЕЛІП,
+Dialogue: 1,0:00:22.40,0:00:22.50,Sub,,0,0,0,,СОНДЫҚТАН {\c&H00E5FF&\fscx112\fscy112}WOW{\c&HFFFFFF&\fscx100\fscy100} PARK-ҚА КЕЛІП,
+Dialogue: 1,0:00:22.50,0:00:23.00,Sub,,0,0,0,,СОНДЫҚТАН WOW {\c&H00E5FF&\fscx112\fscy112}PARK-ҚА{\c&HFFFFFF&\fscx100\fscy100} КЕЛІП,
+Dialogue: 1,0:00:23.00,0:00:23.35,Sub,,0,0,0,,СОНДЫҚТАН WOW PARK-ҚА {\c&H00E5FF&\fscx112\fscy112}КЕЛІП,{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:23.35,0:00:24.90,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}БАЛАЛАРЫҢЫЗБЕН{\c&HFFFFFF&\fscx100\fscy100} БІРГЕ
+Dialogue: 1,0:00:24.90,0:00:25.25,Sub,,0,0,0,,БАЛАЛАРЫҢЫЗБЕН {\c&H00E5FF&\fscx112\fscy112}БІРГЕ{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:25.25,0:00:25.60,Sub,,0,0,0,,{\fscx70\fscy70\t(0,120,\fscx100\fscy100)}{\c&H00E5FF&\fscx112\fscy112}ЖАЙЛЫ{\c&HFFFFFF&\fscx100\fscy100} ДЕМАЛЫҢЫЗДАР!
+Dialogue: 1,0:00:25.60,0:00:27.65,Sub,,0,0,0,,ЖАЙЛЫ {\c&H00E5FF&\fscx112\fscy112}ДЕМАЛЫҢЫЗДАР!{\c&HFFFFFF&\fscx100\fscy100}
