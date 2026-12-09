@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,0.5,0,1,5,0,2,90,90,300,1
+Style: Logo,Inter SemiBold,96,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,12,0,1,5,0,5,0,0,0,1
+Style: Small,Inter,46,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,6,0,1,5,0,5,0,0,0,1
+Style: Corner,Inter SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,6,0,1,4,0,7,0,0,0,1
+Style: Tag,Inter Medium,54,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,3,0,1,5,0,5,0,0,0,1
+Style: Line,Inter,10,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: CTA,Inter SemiBold,84,&H00FFFFFF,&H00FFFFFF,&H60000000,&H00000000,0,0,0,0,100,100,4,0,1,5,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.20,0:00:02.60,Logo,,0,0,0,,{\blur6\an5\pos(540,300)\fad(400,300)}WOW PARK
+Dialogue: 5,0:00:00.50,0:00:02.60,Small,,0,0,0,,{\blur6\an5\pos(540,385)\fad(400,300)}ойын паркі
+Dialogue: 4,0:00:02.60,0:00:27.30,Corner,,0,0,0,,{\blur6\an7\pos(48,56)\fad(400,300)}WOW PARK
+Dialogue: 6,0:00:01.90,0:00:04.70,Tag,,0,0,0,,{\blur6\an5\pos(540,560)\fad(250,250)}няня қызметі
+Dialogue: 6,0:00:01.90,0:00:04.70,Line,,0,0,0,,{\an5\pos(540,612)\p1\fad(250,250)\clip(540,0,540,1920)\t(0,400,\clip(400,0,680,1920))}m 0 0 l 280 0 l 280 3 l 0 3
+Dialogue: 6,0:00:09.60,0:00:11.80,Tag,,0,0,0,,{\blur6\an5\pos(540,560)\fad(250,250)}бала күтуші
+Dialogue: 6,0:00:09.60,0:00:11.80,Line,,0,0,0,,{\an5\pos(540,612)\p1\fad(250,250)\clip(540,0,540,1920)\t(0,400,\clip(400,0,680,1920))}m 0 0 l 280 0 l 280 3 l 0 3
+Dialogue: 6,0:00:12.90,0:00:15.50,Tag,,0,0,0,,{\blur6\an5\pos(540,560)\fad(250,250)}сіз — демаласыз
+Dialogue: 6,0:00:12.90,0:00:15.50,Line,,0,0,0,,{\an5\pos(540,612)\p1\fad(250,250)\clip(540,0,540,1920)\t(0,400,\clip(400,0,680,1920))}m 0 0 l 280 0 l 280 3 l 0 3
+Dialogue: 6,0:00:16.00,0:00:21.10,Tag,,0,0,0,,{\blur6\an5\pos(540,560)\fad(250,250)}балаңыз — ойнайды
+Dialogue: 6,0:00:16.00,0:00:21.10,Line,,0,0,0,,{\an5\pos(540,612)\p1\fad(250,250)\clip(540,0,540,1920)\t(0,400,\clip(400,0,680,1920))}m 0 0 l 280 0 l 280 3 l 0 3
+Dialogue: 6,0:00:21.60,0:00:28.70,CTA,,0,0,0,,{\blur6\an5\pos(540,470)\fad(500,0)}WOW PARK-қа
+Dialogue: 6,0:00:21.90,0:00:28.70,Small,,0,0,0,,{\blur6\an5\pos(540,550)\fad(500,0)}келіңіз
+Dialogue: 1,0:00:00.75,0:00:01.85,Sub,,0,0,0,,{\blur6\fad(120,80)}Сіздер WOW PARK-та
+Dialogue: 1,0:00:01.85,0:00:02.85,Sub,,0,0,0,,{\blur6\fad(120,80)}няня қызметі де
+Dialogue: 1,0:00:02.85,0:00:04.90,Sub,,0,0,0,,{\blur6\fad(120,80)}бар екенін білесіздер ме?
+Dialogue: 1,0:00:05.25,0:00:06.25,Sub,,0,0,0,,{\blur6\fad(120,80)}Иә, бізде
+Dialogue: 1,0:00:06.25,0:00:07.25,Sub,,0,0,0,,{\blur6\fad(120,80)}балаңызға қарайтын,
+Dialogue: 1,0:00:07.25,0:00:08.35,Sub,,0,0,0,,{\blur6\fad(120,80)}онымен бірге
+Dialogue: 1,0:00:08.35,0:00:09.45,Sub,,0,0,0,,{\blur6\fad(120,80)}уақыт өткізетін
+Dialogue: 1,0:00:09.45,0:00:10.75,Sub,,0,0,0,,{\blur6\fad(120,80)}бала күтуші
+Dialogue: 1,0:00:10.75,0:00:12.00,Sub,,0,0,0,,{\blur6\fad(120,80)}қызметі бар
+Dialogue: 1,0:00:12.55,0:00:13.55,Sub,,0,0,0,,{\blur6\fad(120,80)}Сіз өзіңіз демалып,
+Dialogue: 1,0:00:13.55,0:00:15.25,Sub,,0,0,0,,{\blur6\fad(120,80)}дәмді тағамдарыңыздан
+Dialogue: 1,0:00:15.25,0:00:16.75,Sub,,0,0,0,,{\blur6\fad(120,80)}ләззат алып отырған кезде,
+Dialogue: 1,0:00:16.75,0:00:17.65,Sub,,0,0,0,,{\blur6\fad(120,80)}балаңыз да
+Dialogue: 1,0:00:17.65,0:00:18.85,Sub,,0,0,0,,{\blur6\fad(120,80)}біздің ойын алаңында
+Dialogue: 1,0:00:18.85,0:00:21.45,Sub,,0,0,0,,{\blur6\fad(120,80)}көңілді уақыт өткізе алады
+Dialogue: 1,0:00:21.65,0:00:23.35,Sub,,0,0,0,,{\blur6\fad(120,80)}Сондықтан WOW PARK-қа келіп,
+Dialogue: 1,0:00:23.35,0:00:25.25,Sub,,0,0,0,,{\blur6\fad(120,80)}балаларыңызбен бірге
+Dialogue: 1,0:00:25.25,0:00:27.65,Sub,,0,0,0,,{\blur6\fad(120,80)}жайлы демалыңыздар!
